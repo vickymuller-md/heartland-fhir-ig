@@ -1,6 +1,6 @@
 # How to read a synthetic shift alongside IG v0.3.0
 
-**Implementation toolkit v3.5.0-rc.1 · Pending clinical review · Synthetic use only**
+**Implementation toolkit v3.5.0-rc.1 · Synthetic exercise**
 
 Compare the [standalone JSON exercise](../site/public/site-coverage-example.json) with the [facility questionnaire](../input/fsh/questionnaires/HeartlandFacilityTierQuestionnaire.fsh) and [workflow mapping](../input/pagecontent/workflow.md). The exercise lives outside the archived guide. It defines no FHIR resource, profile, terminology, answer option or export contract. Never send it to a FHIR endpoint. The published toolkit v3.4.1, draft IG v0.3.0 and candidate rehearsal have independent versions.
 

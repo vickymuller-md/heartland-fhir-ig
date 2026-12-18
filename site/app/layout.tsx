@@ -27,7 +27,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Heartland · FHIR Implementation Guide",
   description:
-    "Compare the archived R4 questionnaire with a separate synthetic shift exercise. An educational implementation-support resource pending clinical review.",
+    "Compare the archived R4 questionnaire with a separate synthetic shift exercise. An educational implementation-support resource.",
   authors: [{ name: "Vicky Muller Ferreira, MD", url: "https://heartlandprotocol.org" }],
   metadataBase: new URL("https://fhir.heartlandprotocol.org"),
   openGraph: {

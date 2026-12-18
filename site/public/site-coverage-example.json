@@ -1,5 +1,5 @@
 {
-  "notice": "Synthetic exercise only. Pending clinical review. Outside the FHIR package. No FHIR import.",
+  "notice": "Synthetic exercise only. Outside the FHIR package. No FHIR import.",
   "toolkit": "v3.5.0-rc.1",
   "exercise_id": "SYN-01",
   "site_code": "SIM-A",

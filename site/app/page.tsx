@@ -460,7 +460,7 @@ function ModuleCard({ m }: { m: ModuleEntry }) {
 
 const STATUS_ROWS: Array<{ stream: string; state: string; tone: "ok" | "draft" | "pending" }> = [
   { stream: "Cureus article", state: "Published article; separate from software validation", tone: "ok" },
-  { stream: "HEARTLAND Toolkit", state: "Published v3.4.1 · v3.5.0-rc.1 pending clinical review", tone: "draft" },
+  { stream: "HEARTLAND Toolkit", state: "Published v3.4.1 · v3.5.0-rc.1 release candidate", tone: "draft" },
   { stream: "FHIR IG", state: "v0.3.0 archived release — draft and experimental", tone: "draft" },
   { stream: "Zenodo archives", state: "Software v0.3.0 archived; technical report 1.0 remains a separate historical work", tone: "ok" },
   { stream: "Pilot site EHR validation", state: "Phase 3 — not yet started", tone: "pending" },

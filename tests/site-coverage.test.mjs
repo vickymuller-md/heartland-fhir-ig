@@ -30,7 +30,7 @@ test("landing keeps the review example outside IG downloads", () => {
   const home = read("site/app/page.tsx");
   const component = read("site/app/coverage.tsx");
   assert.ok(home.includes("<Coverage />") && home.includes('href="#coverage"'));
-  for (const term of ['id="coverage"', 'href="/site-coverage-example.json" download', 'Pending clinical review',
+  for (const term of ['id="coverage"', 'href="/site-coverage-example.json" download', 'Synthetic handoff exercise',
     "implementation#resources", "guide#implementation-readiness", "v3.4.1", "Do not submit"]) {
     assert.ok(component.includes(term), term);
   }

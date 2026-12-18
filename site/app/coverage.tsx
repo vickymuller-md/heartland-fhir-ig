@@ -12,7 +12,7 @@ export function Coverage() {
     <section id="coverage" aria-labelledby="coverage-title" className="scroll-mt-24 border-b border-grid bg-terminal">
       <div className="mx-auto max-w-[1200px] px-6 py-16 md:py-24">
         <p className="text-xs font-medium uppercase tracking-[0.13em] text-signal-deep">
-          Toolkit {example.toolkit} · Pending clinical review
+          Toolkit {example.toolkit} · Synthetic handoff exercise
         </p>
         <div className="mt-4 grid gap-8 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-5">

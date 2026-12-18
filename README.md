@@ -6,7 +6,7 @@ Public site: [fhir.heartlandprotocol.org](https://fhir.heartlandprotocol.org). T
 
 ## Site coverage rehearsal
 
-**Implementation toolkit v3.5.0-rc.1 · Pending clinical review.** Read the [synthetic handoff exercise](docs/site-coverage.md) alongside the five-item facility questionnaire. The [standalone JSON](site/public/site-coverage-example.json) describes eight operational functions for one fictional shift. Its local codes never become FHIR answers. The exercise is separate from the published toolkit v3.4.1, the archived IG v0.3.0 and the IG downloads. It does not change any FSH definition or example count.
+**Implementation toolkit v3.5.0-rc.1 · Release candidate.** Read the [synthetic handoff exercise](docs/site-coverage.md) alongside the five-item facility questionnaire. The [standalone JSON](site/public/site-coverage-example.json) describes eight operational functions for one fictional shift. Its local codes never become FHIR answers. The exercise is separate from the published toolkit v3.4.1, the archived IG v0.3.0 and the IG downloads. It does not change any FSH definition or example count.
 
 ## Scope and boundary
 
