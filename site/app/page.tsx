@@ -1,3 +1,4 @@
+import { Coverage } from "./coverage";
 import { Masthead, Colophon } from "@heartland/ui";
 
 /* ────────────────────────────────────────────────────────────────────────── */
@@ -32,6 +33,7 @@ export default function Home() {
       <Masthead
         currentSite="fhir"
         navItems={[
+          { label: "Shift exercise", href: "#coverage" },
           {
             label: "Browse IG",
             href: "/ig/artifacts.html",
@@ -48,15 +50,18 @@ export default function Home() {
           external: true,
         }}
       />
-      <Hero />
-      <WhyExists />
-      <Modules />
-      <Status />
-      <Downloads />
-      <OpenScience />
+      <main>
+        <Hero />
+        <Coverage />
+        <WhyExists />
+        <Modules />
+        <Status />
+        <Downloads />
+        <OpenScience />
+      </main>
       <Colophon
         currentSite="fhir"
-        description="Draft FHIR R4 structures and synthetic examples for educational implementation-support. Clinical validation and vendor interoperability are not established. Narrative CC-BY 4.0; tooling MIT."
+        description="An educational implementation-support resource with draft FHIR R4 structures and synthetic examples. Clinical validation and vendor interoperability remain unverified. Narrative CC-BY 4.0. Tooling MIT."
         extraBlocks={[
           {
             title: "IG Artifacts",
@@ -122,18 +127,17 @@ function Hero() {
             </p>
 
             <h1 className="mt-7 text-[clamp(2.4rem,5.6vw,4.75rem)] font-editorial font-semibold leading-[1.04] tracking-[-0.025em] text-cool">
-              Structured data for heart failure care{" "}
-              <span className="font-display italic font-normal text-alert">
-                where there&rsquo;s
+              FHIR R4 for{" "}
+              <span className="font-display font-normal italic text-signal-deep">
+                rural heart failure
               </span>{" "}
-              no cardiologist.
+              workflows
             </h1>
 
             <p className="mt-7 max-w-2xl font-editorial text-[17px] leading-[1.65] text-cool/75 md:text-[18px]">
-              A draft FHIR R4 specification for structured HEARTLAND examples.
-              Explicit risk-input weights, complete-response checks, and synthetic
-              identifiers support technical evaluation. Vendor interoperability
-              and clinical validation are not established.
+              Inspect the draft profiles and trace a referral between two fictional
+              teams. See which facts the questionnaire captures and which still
+              need human confirmation.
             </p>
 
             <div className="mt-10 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
@@ -145,10 +149,10 @@ function Hero() {
                 <span className="transition-transform group-hover:translate-x-1">→</span>
               </a>
               <a
-                href="/ig/background.html"
+                href="#coverage"
                 className="group inline-flex items-center gap-2 font-editorial text-[15px] font-medium text-cool/85 transition-colors hover:text-alert"
               >
-                Read background
+                Explore a shift
                 <span className="transition-transform group-hover:translate-x-1">→</span>
               </a>
               <a
@@ -165,7 +169,7 @@ function Hero() {
             <p className="mt-12 max-w-xl font-editorial text-[12.5px] leading-relaxed text-stone">
               For professional educational use, not direct patient care.
               Examples are synthetic. Do not enter real patient information.
-              Software v0.3.0 is archived; its draft and experimental status is unchanged.
+              The archived v0.3.0 IG remains experimental. No clinical or vendor validation is established.
             </p>
           </div>
 
@@ -219,9 +223,8 @@ function WhyExists() {
             Why this IG exists
           </p>
           <h2 className="mt-5 text-[clamp(1.85rem,3.5vw,2.85rem)] font-editorial font-semibold leading-[1.15] tracking-[-0.015em] text-cool">
-            The protocol is published. The{" "}
-            <span className="font-display italic font-normal text-alert">EHR pieces</span>{" "}
-            are not. This IG is the bridge.
+            A shared structure for{" "}
+            <span className="font-display italic font-normal text-signal-deep">technical evaluation</span>
           </h2>
         </div>
 
@@ -315,7 +318,7 @@ const MODULES: ModuleEntry[] = [
   },
   {
     title: "Medication planning",
-    body: "A draft care plan aligned with the Toolkit candidate. Tier does not prescribe treatment timing; a plan is not an authorized medication order.",
+    body: "The draft care plan records intent. Clinical timing and authorization require separate review.",
     href: "/ig/StructureDefinition-heartland-careplan.html",
     artifact: "CarePlan profile",
     glyph: "M 8 3 H 16 V 9 L 21 14 V 21 H 3 V 14 L 8 9 Z M 12 14 V 18",
@@ -355,7 +358,7 @@ const MODULES: ModuleEntry[] = [
   },
   {
     title: "Primary-care linkage",
-    body: "Warm-handoff protocol: roles, triggers, and shared documentation between discharge and longitudinal primary care.",
+    body: "The separate shift exercise illustrates handoff evidence. The IG has no operational transfer profile.",
     href: null,
     artifact: "Phase 2",
     glyph: "M 8 7 a 3 3 0 1 0 0 -0.1 Z M 16 7 a 3 3 0 1 0 0 -0.1 Z M 4 19 c 0 -3 2 -5 4 -5 c 2 0 4 2 4 5 M 12 19 c 0 -3 2 -5 4 -5 c 2 0 4 2 4 5",
@@ -363,7 +366,7 @@ const MODULES: ModuleEntry[] = [
   },
   {
     title: "Implementation tier",
-    body: "Facility capacity questionnaire and tier codes; no validated automatic assignment or permission to reduce clinical requirements.",
+    body: "Five facility items capture selected resources. Task coverage, accepted roles and shift evidence require separate review.",
     href: "/ig/Questionnaire-heartland-facility-tier-questionnaire.html",
     artifact: "FacilityTierQuestionnaire + ext.",
     glyph: "M 4 20 V 12 H 9 V 20 Z M 9 20 V 8 H 15 V 20 Z M 15 20 V 4 H 20 V 20 Z",
@@ -457,7 +460,7 @@ function ModuleCard({ m }: { m: ModuleEntry }) {
 
 const STATUS_ROWS: Array<{ stream: string; state: string; tone: "ok" | "draft" | "pending" }> = [
   { stream: "Cureus article", state: "Published article; separate from software validation", tone: "ok" },
-  { stream: "HEARTLAND Toolkit", state: "V3.3 published; V3.4 release candidate", tone: "draft" },
+  { stream: "HEARTLAND Toolkit", state: "Published v3.4.1 · v3.5.0-rc.1 pending clinical review", tone: "draft" },
   { stream: "FHIR IG", state: "v0.3.0 archived release — draft and experimental", tone: "draft" },
   { stream: "Zenodo archives", state: "Software v0.3.0 archived; technical report 1.0 remains a separate historical work", tone: "ok" },
   { stream: "Pilot site EHR validation", state: "Phase 3 — not yet started", tone: "pending" },
@@ -479,10 +482,9 @@ function Status() {
               </span>
             </h2>
             <p className="mt-6 max-w-md font-editorial text-[15.5px] leading-relaxed text-cool/70">
-              v0.3.0 is an archived technical draft, not an assertion of deployment
-              readiness or clinical approval. Tier and education content is aligned
-              with the Toolkit candidate; operational exchange and external EHR
-              validation remain separate checks.
+              The archived IG v0.3.0 remains an experimental technical draft.
+              The new exercise preserves the original questionnaire and codes.
+              Operational exchange and external EHR testing remain separate work.
             </p>
           </div>
           <div className="md:col-span-7">
@@ -517,7 +519,7 @@ function StatusPill({
   const dot =
     tone === "ok" ? "bg-signal" : tone === "draft" ? "bg-alert" : "bg-stone";
   const text =
-    tone === "ok" ? "text-signal" : tone === "draft" ? "text-alert" : "text-stone";
+    tone === "ok" ? "text-signal" : tone === "draft" ? "text-cool" : "text-cool/80";
   return (
     <span className="inline-flex items-center gap-2">
       <span className={`h-1.5 w-1.5 rounded-full ${dot}`} aria-hidden />
@@ -557,7 +559,7 @@ function OpenScience() {
             />
             <DepositRow
               kind="Protocol"
-              label="Zenodo"
+              label="Historical toolkit archive"
               href="https://doi.org/10.5281/zenodo.19101219"
               meta="Published Toolkit V3.3 · DOI 10.5281/zenodo.19101219"
             />
@@ -595,7 +597,7 @@ function OpenScience() {
               kind="Companion app"
               label="app.heartlandprotocol.org"
               href="https://app.heartlandprotocol.org"
-              meta="Eight interactive modules · MIT"
+              meta="Clinical implementation companion · educational use"
             />
           </div>
         </div>

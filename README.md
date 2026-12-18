@@ -4,6 +4,10 @@ Draft FHIR R4 resources for educational implementation-support and synthetic int
 
 Public site: [fhir.heartlandprotocol.org](https://fhir.heartlandprotocol.org). The deployed pages and historical archives can lag this checkout; a local build is not a publication.
 
+## Site coverage rehearsal
+
+**Implementation toolkit v3.5.0-rc.1 · Pending clinical review.** Read the [synthetic handoff exercise](docs/site-coverage.md) alongside the five-item facility questionnaire. The [standalone JSON](site/public/site-coverage-example.json) describes eight operational functions for one fictional shift. Its local codes never become FHIR answers. The exercise is separate from the published toolkit v3.4.1, the archived IG v0.3.0 and the IG downloads. It does not change any FSH definition or example count.
+
 ## Scope and boundary
 
 This Implementation Guide is an educational implementation-support resource for healthcare professionals. It does not provide medical diagnoses, treatment recommendations for individual patients, or replace clinical judgment. Not intended for direct patient care. For professional use only.
@@ -118,7 +122,7 @@ The synthetic county extension is compatible with the existing export shape, but
 These are different artifacts and versions:
 
 - Article: Muller Ferreira V. *HEARTLAND Protocol: An Implementation Framework for Primary Care-Led Heart Failure Management in Rural Settings.* Cureus. 2026. [10.7759/cureus.104817](https://doi.org/10.7759/cureus.104817).
-- Published Toolkit V3.3: [10.5281/zenodo.19101219](https://doi.org/10.5281/zenodo.19101219). Toolkit V3.4 remains a separate release candidate.
+- Published Toolkit V3.3: [10.5281/zenodo.19101219](https://doi.org/10.5281/zenodo.19101219). This older reference is distinct from the published v3.4.1 toolkit and the current rehearsal candidate.
 - Historical IG software **v0.1.1**: [10.5281/zenodo.19634998](https://doi.org/10.5281/zenodo.19634998). This DOI does not identify candidate 0.3.0.
 - Technical report: *An Open FHIR R4 Implementation Guide for Structured Rural Heart-Failure Research Workflows*, **1.0**. [Version DOI](https://doi.org/10.5281/zenodo.22137122); [concept DOI](https://doi.org/10.5281/zenodo.22137121). Not a software conformance certificate.
 - [OSF project](https://doi.org/10.17605/OSF.IO/YUSGH).

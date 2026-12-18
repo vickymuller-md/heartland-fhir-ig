@@ -20,6 +20,7 @@
   --font-sans: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
   --font-editorial: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-instrument-serif), Georgia, serif;
+  --font-mono-editorial: var(--font-jetbrains-mono);
   --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 }
 
@@ -27,7 +28,7 @@
   html, body {
     background: var(--color-terminal);
     color: var(--color-cool);
-    font-family: var(--font-editorial);
+    font-family: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
   }

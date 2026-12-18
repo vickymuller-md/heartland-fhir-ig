@@ -1,0 +1,108 @@
+{
+  "notice": "Synthetic exercise only. Pending clinical review. Outside the FHIR package. No FHIR import.",
+  "toolkit": "v3.5.0-rc.1",
+  "exercise_id": "SYN-01",
+  "site_code": "SIM-A",
+  "shift": "08:00-16:00 UTC",
+  "reviewer_role": "Observer A",
+  "ig_version": "0.3.0",
+  "questionnaire": "heartland-facility-tier-questionnaire",
+  "functions": [
+    {
+      "domain": "Risk assessment",
+      "scope": "Check admission inputs",
+      "coverage_state": "L",
+      "evidence": "Drill A1",
+      "primary_role": "Local clinician",
+      "backup_role": "Covering clinician",
+      "accepted_at": "",
+      "review_owner": "Clinical lead",
+      "next_check": "Repeat with a missing input",
+      "questionnaire_item": ""
+    },
+    {
+      "domain": "Medication review and access",
+      "scope": "Advise on one access issue",
+      "coverage_state": "P",
+      "evidence": "Acceptance A2",
+      "primary_role": "Hub consultant",
+      "backup_role": "Hub alternate",
+      "accepted_at": "09:40",
+      "review_owner": "Local clinician",
+      "next_check": "Confirm return and local action",
+      "questionnaire_item": "pharmd-available"
+    },
+    {
+      "domain": "Monitoring",
+      "scope": "Review the paper log",
+      "coverage_state": "L",
+      "evidence": "Drill A3",
+      "primary_role": "Local nurse",
+      "backup_role": "Covering nurse",
+      "accepted_at": "",
+      "review_owner": "Clinical lead",
+      "next_check": "Repeat during an outage",
+      "questionnaire_item": "monitoring-tech"
+    },
+    {
+      "domain": "Discharge education",
+      "scope": "Rehearse eight teach-back domains",
+      "coverage_state": "L",
+      "evidence": "Drill A4",
+      "primary_role": "Local educator",
+      "backup_role": "Covering educator",
+      "accepted_at": "",
+      "review_owner": "Education lead",
+      "next_check": "Repeat with language support",
+      "questionnaire_item": ""
+    },
+    {
+      "domain": "Follow-up",
+      "scope": "Arrange the next visit",
+      "coverage_state": "U",
+      "evidence": "Schedule requested A5",
+      "primary_role": "Local scheduler",
+      "backup_role": "Unverified",
+      "accepted_at": "",
+      "review_owner": "Clinic lead",
+      "next_check": "Verify a slot and backup",
+      "questionnaire_item": ""
+    },
+    {
+      "domain": "Staffing",
+      "scope": "Cover a second absence",
+      "coverage_state": "G",
+      "evidence": "Rota gap A6",
+      "primary_role": "Roster lead",
+      "backup_role": "Unavailable",
+      "accepted_at": "",
+      "review_owner": "Operations lead",
+      "next_check": "Secure coverage and repeat",
+      "questionnaire_item": "staffing-level"
+    },
+    {
+      "domain": "Community support",
+      "scope": "Arrange a ride",
+      "coverage_state": "U",
+      "evidence": "Request sent A7",
+      "primary_role": "Local coordinator",
+      "backup_role": "Unverified",
+      "accepted_at": "",
+      "review_owner": "Outreach lead",
+      "next_check": "Check for explicit acceptance",
+      "questionnaire_item": "chw-program"
+    },
+    {
+      "domain": "Financial access",
+      "scope": "Check assistance options",
+      "coverage_state": "L",
+      "evidence": "Drill A8",
+      "primary_role": "Local navigator",
+      "backup_role": "Covering navigator",
+      "accepted_at": "",
+      "review_owner": "Operations lead",
+      "next_check": "Rehearse an unsuccessful request",
+      "questionnaire_item": "financial-navigation"
+    }
+  ]
+}
